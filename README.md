@@ -26,7 +26,8 @@
 ## Languages and Tools:
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,git,github" alt="HTML, CSS, JavaScript, Git, GitHub" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,git,github,supabase,cloudflare" alt="Tools" />
+  <img src="https://img.shields.io/badge/Resend-000000?style=for-the-badge&logo=resend&logoColor=white" alt="Resend" />
 </p>
 
 ## Featured project
