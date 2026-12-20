@@ -9,10 +9,10 @@
   <img src="https://komarev.com/ghpvc/?username=remidigitals&label=Profile%20views&color=8D080E&style=flat" alt="Profile views" />
 </p>
 
-- 🌱 Building **AI MONEY LAB**, a step-by-step online course for Filipinos who want to learn AI content creation
+- 🌱 Founder of and **AI MONEY LAB**, a step-by-step online course for Filipinos who want to learn AI content creation
 - 💬 Ask me about **digital business, AI video, AI images, and digital products**
 - 🎓 Lifetime access, one-time payment, with a classroom you can open anytime
-- 📫 Reach me on Messenger: [m.me/remidigitaIs](https://m.me/remidigitaIs)
+- 📫 Reach me on Facebook (1M+ followers) / Messenger: [m.me/remidigitaIs](https://m.me/remidigitaIs)
 
 ## Connect with me:
 
