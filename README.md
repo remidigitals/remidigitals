@@ -53,14 +53,10 @@
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,git,github,supabase,cloudflare" alt="HTML, CSS, JavaScript, Git, GitHub, Supabase and Cloudflare" />
-  <br/>
-  <img src="https://img.shields.io/badge/Resend-000000?style=for-the-badge&logo=resend&logoColor=white" alt="Resend" />
-<img src="https://www.google.com/s2/favicons?domain=systeme.io&sz=128" height="48" alt="systeme.io" title="systeme.io" />
-<img src="https://www.google.com/s2/favicons?domain=canva.com&sz=128" height="48" alt="Canva and Canva Sites" title="Canva and Canva Sites" />
-  <br/>
-  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
-  <img src="https://img.shields.io/badge/Google_Flow-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Flow" />
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
+  <img src="https://www.google.com/s2/favicons?domain=resend.com&sz=128" width="48" height="48" alt="Resend" title="Resend" />
+  <img src="https://www.google.com/s2/favicons?domain=systeme.io&sz=128" width="48" height="48" alt="systeme.io" title="systeme.io" />
+  <img src="https://www.google.com/s2/favicons?domain=canva.com&sz=128" width="48" height="48" alt="Canva" title="Canva" />
+  <img src="https://www.google.com/s2/favicons?domain=labs.google&sz=128" width="48" height="48" alt="Google Flow" title="Google Flow" />
 </p>
 
 <p align="center">
