@@ -16,7 +16,7 @@
 
 <h2 align="center">Connect With Me</h2>
 
-<p align="center">Ask me about <b>digital business, AI video, AI images and digital products</b>.<br/>Reach me on Facebook (1M+ followers) or Messenger.</p>
+<p align="center">Ask me about <b>digital business, AI images & video generation, digital products, and Scrubly stuffs!</b>.<br/>Reach me on Facebook (1M+ followers) or Messenger.</p>
 
 <p align="center">
   <a href="https://www.facebook.com/remidigitaIs"><img src="https://img.shields.io/badge/Facebook-8D080E?style=for-the-badge&logo=facebook&logoColor=ECBF1F" alt="Facebook" /></a>
