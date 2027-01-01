@@ -55,6 +55,13 @@
   <img src="https://skillicons.dev/icons?i=html,css,js,git,github,supabase,cloudflare" alt="HTML, CSS, JavaScript, Git, GitHub, Supabase and Cloudflare" />
   <br/>
   <img src="https://img.shields.io/badge/Resend-000000?style=for-the-badge&logo=resend&logoColor=white" alt="Resend" />
+  <img src="https://img.shields.io/badge/systeme.io-1E6FF2?style=for-the-badge" alt="systeme.io" />
+  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge" alt="Canva" />
+  <img src="https://img.shields.io/badge/Canva_Sites-7D2AE8?style=for-the-badge" alt="Canva Sites" />
+  <br/>
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
+  <img src="https://img.shields.io/badge/Google_Flow-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Flow" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
 </p>
 
 <p align="center">
