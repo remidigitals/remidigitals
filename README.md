@@ -9,7 +9,7 @@
 <h3 align="center">🚀 Founder, CEO &amp; Developer of Scrubly and AI Money Lab</h3>
 <h4 align="center">💼 Digital Business Coach since 2020</h4>
 
-<p align="center"><i>I build digital products that help Filipinos learn, grow and earn.</i></p>
+<p align="center"><i>I build educational platforms and digital products that help students build study habits and Filipinos grow and earn.</i></p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=remidigitals&label=Profile%20views&color=8D080E&style=for-the-badge" alt="Profile views" />
