@@ -55,9 +55,8 @@
   <img src="https://skillicons.dev/icons?i=html,css,js,git,github,supabase,cloudflare" alt="HTML, CSS, JavaScript, Git, GitHub, Supabase and Cloudflare" />
   <br/>
   <img src="https://img.shields.io/badge/Resend-000000?style=for-the-badge&logo=resend&logoColor=white" alt="Resend" />
-  <img src="https://img.shields.io/badge/systeme.io-1E6FF2?style=for-the-badge" alt="systeme.io" />
-  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge" alt="Canva" />
-  <img src="https://img.shields.io/badge/Canva_Sites-7D2AE8?style=for-the-badge" alt="Canva Sites" />
+<img src="https://www.google.com/s2/favicons?domain=systeme.io&sz=128" height="48" alt="systeme.io" title="systeme.io" />
+<img src="https://www.google.com/s2/favicons?domain=canva.com&sz=128" height="48" alt="Canva and Canva Sites" title="Canva and Canva Sites" />
   <br/>
   <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
   <img src="https://img.shields.io/badge/Google_Flow-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Flow" />
