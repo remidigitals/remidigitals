@@ -1,4 +1,4 @@
-<p align="center"><img src="header.svg" width="100%" alt="Rae, Tech Entrepreneur. Founder, CEO and Developer" /></p>
+<p align="center"><img src="header.svg" width="100%" alt="Remi, Tech Entrepreneur. Founder, CEO and Developer" /></p>
 
 <p align="center"><i>Building digital products, innovative platforms and technology-driven businesses, turning ideas into reality.</i></p>
 
@@ -35,4 +35,4 @@
   <img src="https://www.google.com/s2/favicons?domain=labs.google&sz=128" width="48" height="48" alt="Google Flow" title="Google Flow" />
 </p>
 
-<p align="center"><sub>© 2027 Rae</sub></p>
+<p align="center"><sub>© 2027 Remi</sub></p>
